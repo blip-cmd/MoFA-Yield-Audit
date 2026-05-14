@@ -1,0 +1,5 @@
+# GitHub Linguist Configuration
+# Exclude data and documentation from language statistics
+
+yield.csv linguist-vendored
+README.md linguist-documentation
